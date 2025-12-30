@@ -1,4 +1,3 @@
 # repo_teste
 
-
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Descrição atualizada
