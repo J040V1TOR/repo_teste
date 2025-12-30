@@ -1,4 +1,4 @@
 # repo_teste
 
 
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Após o clone 
